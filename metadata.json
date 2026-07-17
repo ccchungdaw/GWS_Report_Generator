@@ -1,0 +1,6 @@
+{
+  "name": "Google Workspace Reports Explorer",
+  "description": "An interactive directory, database, and custom Google Apps Script generator for all Google Workspace Admin Console activity and usage reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
